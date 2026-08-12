@@ -1,0 +1,8 @@
+{
+  "name": "Cadastro de Contatos",
+  "description": "Aplicativo para cadastro e gerenciamento de contatos com suporte ao banco de dados Supabase.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
